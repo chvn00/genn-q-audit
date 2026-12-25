@@ -1,0 +1,29 @@
+{
+  "title": "GENN-Q audit: reproducibility package",
+  "upload_type": "software",
+  "description": "Original and corrected code, per-seed results, figures and tests of 'Beyond Accuracy: Auditing Quantum-Inspired Neural Networks and the Gains of a Closed-Form Entangled Activation'.",
+  "creators": [
+    {
+      "name": "Valencia Niño, Cesar Hernando",
+      "affiliation": "UNITEL Research Group, Faculty of Telecommunications Engineering, Universidad Santo Tomás, Bucaramanga",
+      "orcid": "0000-0001-6077-6458"
+    },
+    {
+      "name": "Mora Pérez, Zully Alexandra",
+      "affiliation": "Mechatronic Applications Research Group, Universidad Santo Tomás, Bucaramanga",
+      "orcid": "0000-0003-1042-7094"
+    },
+    {
+      "name": "Niño, Kelly Johana",
+      "affiliation": "Mechatronic Applications Research Group, Universidad Santo Tomás, Bucaramanga"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum-inspired machine learning",
+    "reproducibility",
+    "explainable AI",
+    "variational quantum classifier",
+    "neuroevolution"
+  ]
+}

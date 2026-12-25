@@ -1,0 +1,7 @@
+task,activation,total,unmasked,feeding,active_old,active
+iris,entangled2,131,11.07,12.33,91.53,97.87
+iris,entangled3,131,10.8,13.57,89.4,103.23
+mg,entangled2,449,24.3,27.4,341.2,381.5
+mg,entangled3,449,24.43,28.8,343.07,399.83
+cartpole_bc,entangled2,170,17.43,19.47,124.03,134.2
+cartpole_bc,entangled3,170,17.77,20.67,126.37,140.87

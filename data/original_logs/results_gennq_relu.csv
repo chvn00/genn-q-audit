@@ -1,0 +1,4 @@
+Task Name,Task Type,Metric Value,Sparsity,Activation
+iris,Classification,0.6,0.4375,relu
+mg,Regression,0.0013592441210485149,0.15625,relu
+cartpole_bc,Classification,0.9425,0.25,relu

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "GENN-Q audit: reproducibility package"
+authors:
+  - family-names: "Valencia Niño"
+    given-names: "Cesar Hernando"
+    orcid: "https://orcid.org/0000-0001-6077-6458"
+    affiliation: "UNITEL Research Group, Faculty of Telecommunications Engineering, Universidad Santo Tomás, Bucaramanga, Colombia"
+  - family-names: "Mora Pérez"
+    given-names: "Zully Alexandra"
+    orcid: "https://orcid.org/0000-0003-1042-7094"
+    affiliation: "Mechatronic Applications Research Group, Faculty of Mechatronics Engineering, Universidad Santo Tomás, Bucaramanga, Colombia"
+  - family-names: "Niño"
+    given-names: "Kelly Johana"
+    affiliation: "Mechatronic Applications Research Group, Faculty of Mechatronics Engineering, Universidad Santo Tomás, Bucaramanga, Colombia"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: MIT
+keywords: [quantum-inspired machine learning, reproducibility, explainable artificial intelligence, variational quantum classifier, neuroevolution]

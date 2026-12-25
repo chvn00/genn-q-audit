@@ -1,0 +1,9 @@
+hidden,block_size,trials,max_abs_diff_vs_qiskit_statevector
+16,2,20,3.331e-16
+16,3,20,5.551e-16
+32,2,20,4.441e-16
+32,3,20,4.441e-16
+24,2,20,2.776e-16
+24,3,20,5.551e-16
+
+Overall max |vectorized - qiskit_statevector| across all configurations = 5.551e-16

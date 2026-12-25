@@ -1,0 +1,4 @@
+Task,Type,Metric,Classical (quantum-inspired),True-quantum (Qiskit),Sparsity_classical,Sparsity_quantum,phi_classical,beta_classical,phi_quantum,beta_quantum
+Iris,Classification,Accuracy,0.7333,0.3,0.312,0.1875,0.562,0.971,1.157,2.095
+Mackey-Glass,Regression,MSE,0.001431,0.001703,0.312,0.21875,1.501,2.55,0.497,2.212
+CartPole-BC,Classification,Accuracy,0.9363,0.9513,0.417,0.4167,1.254,2.209,0.694,1.863

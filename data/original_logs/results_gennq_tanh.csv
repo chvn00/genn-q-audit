@@ -1,0 +1,4 @@
+Task Name,Task Type,Metric Value,Sparsity,Activation
+iris,Classification,0.6333333333333333,0.1875,tanh
+mg,Regression,0.003356846491613101,0.25,tanh
+cartpole_bc,Classification,0.93875,0.25,tanh

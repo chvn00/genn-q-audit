@@ -1,0 +1,17 @@
+Gen 1/10 - best (1-acc): 0.3509 mean: 0.3731 pareto_size: 3
+Gen 2/10 - best (1-acc): 0.3509 mean: 0.3728 pareto_size: 3
+Gen 3/10 - best (1-acc): 0.3509 mean: 0.3721 pareto_size: 3
+Gen 4/10 - best (1-acc): 0.3509 mean: 0.3701 pareto_size: 4
+Gen 5/10 - best (1-acc): 0.3509 mean: 0.3689 pareto_size: 5
+Gen 6/10 - best (1-acc): 0.3509 mean: 0.3672 pareto_size: 5
+Gen 7/10 - best (1-acc): 0.3509 mean: 0.3660 pareto_size: 2
+Gen 8/10 - best (1-acc): 0.3509 mean: 0.3643 pareto_size: 2
+Gen 9/10 - best (1-acc): 0.3509 mean: 0.3628 pareto_size: 3
+Gen 10/10 - best (1-acc): 0.3450 mean: 0.3596 pareto_size: 4
+
+Final Pareto solutions (test set evaluation):
+#1: acc=0.6257 f1=0.7698 l1=10.4764
+#2: acc=0.6257 f1=0.7698 l1=10.4129
+#3: acc=0.6257 f1=0.7698 l1=9.3694
+#4: acc=0.6257 f1=0.7698 l1=9.3459
+Benchmark finished in 20.2s. Pareto size: 4

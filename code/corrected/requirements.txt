@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+matplotlib
+torch==2.16.0
+deap==1.4.4
+gymnasium==1.4.0
+scikit-learn==1.9.1
+pennylane==0.45.1
+qiskit==2.6.3

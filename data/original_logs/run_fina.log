@@ -1,0 +1,79 @@
+Shape X: (569, 30)
+Shape y: (569,)
+Clases: [0 1]
+Shape X_train_2d: (398, 4)
+Shape X_test_2d: (171, 4)
+>> Usando dispositivo: pennylane-lightning (lightning.qubit) — más rápido para simulación local
+Using PennyLane AdamOptimizer
+DEBUG: n_params=72, weights_classical.shape=(72,), dtype=float64
+
+=== ENTRENAMIENTO CLÁSICO DEL VQC (BASELINE) ===
+Running 5 restarts for VQC classical training (each 60 epochs)...
+/opt/homebrew/Caskroom/miniforge/base/envs/ai/lib/python3.11/site-packages/pennylane/_grad.py:310: UserWarning: Attempted to differentiate a function with no trainable parameters. If this is unintended, please add trainable parameters via the 'requires_grad' attribute or 'argnum' keyword.
+  warnings.warn(
+ Restart 1/5 - val_loss: 1.3153
+ Restart 2/5 - val_loss: 1.3322
+ Restart 3/5 - val_loss: 1.3138
+ Restart 4/5 - val_loss: 1.3369
+ Restart 5/5 - val_loss: 1.3349
+Selected best restart val_loss=1.3138
+
+Resultados VQC (optimización clásica):
+Accuracy train: 0.4045226130653266
+Accuracy test : 0.4093567251461988
+F1 test       : 0.24060150375939848
+
+--- Clasificador clásico sobre características cuánticas (VQC classic -> LR) ---
+VQC classic + LR | Accuracy test: 0.6257 | F1 test: 0.7698
+
+=== MODELO CLÁSICO DE REFERENCIA (SVM) ===
+Accuracy train: 0.9723618090452262
+Accuracy test : 0.9590643274853801
+F1 test       : 0.9680365296803652
+
+--- Readout MLP sobre características cuánticas (VQC classic -> MLP) ---
+VQC classic + MLP | Accuracy test: 0.6257 | F1 test: 0.7698
+
+=== ENTRENAMIENTO EVOLUTIVO (GA) DEL VQC ===
+Generación 1/15 - Mejor fitness: 0.4083 - Fitness medio: 0.3787
+Generación 2/15 - Mejor fitness: 0.4083 - Fitness medio: 0.3817
+Generación 3/15 - Mejor fitness: 0.4083 - Fitness medio: 0.3837
+Generación 4/15 - Mejor fitness: 0.4167 - Fitness medio: 0.3896
+Generación 5/15 - Mejor fitness: 0.4167 - Fitness medio: 0.3875
+Generación 6/15 - Mejor fitness: 0.4167 - Fitness medio: 0.3879
+Generación 7/15 - Mejor fitness: 0.4167 - Fitness medio: 0.3900
+Generación 8/15 - Mejor fitness: 0.4167 - Fitness medio: 0.3833
+Generación 9/15 - Mejor fitness: 0.4250 - Fitness medio: 0.3904
+Generación 10/15 - Mejor fitness: 0.4250 - Fitness medio: 0.3875
+Generación 11/15 - Mejor fitness: 0.4250 - Fitness medio: 0.3908
+Generación 12/15 - Mejor fitness: 0.4250 - Fitness medio: 0.3975
+Generación 13/15 - Mejor fitness: 0.4250 - Fitness medio: 0.3896
+Generación 14/15 - Mejor fitness: 0.4250 - Fitness medio: 0.3908
+Generación 15/15 - Mejor fitness: 0.4250 - Fitness medio: 0.3917
+
+Mejor fitness encontrado por el GA (accuracy en validación): 0.425
+
+Resultados VQC (optimizado con GA):
+Accuracy train: 0.38944723618090454
+Accuracy test : 0.40350877192982454
+F1 test       : 0.08928571428571429
+
+--- Readout MLP sobre características cuánticas (VQC GA -> MLP) ---
+VQC GA + MLP | Accuracy test: 0.6257 | F1 test: 0.7698
+
+--- Clasificador clásico sobre características cuánticas (VQC GA -> LR) ---
+VQC GA + LR | Accuracy test: 0.6257 | F1 test: 0.7698
+
+==========================================
+          RESUMEN DE RESULTADOS          
+==========================================
+SVM clásico:
+  Accuracy test: 0.9591 | F1 test: 0.9680
+
+VQC (optimización clásica):
+  Accuracy test: 0.4094 | F1 test: 0.2406
+
+VQC (optimizado con GA):
+  Accuracy test: 0.4035 | F1 test: 0.0893
+
+Generando matrices de confusión (conjunto de test)...
